@@ -1,0 +1,2023 @@
+{
+ "optimizacion": [
+  {
+   "escenario": "E1",
+   "trimestre": "Mar-May",
+   "metodo": "WS",
+   "rellenos": 4,
+   "costo": 27025597.522591226,
+   "Z1": 2e-06,
+   "def_PAB": 0.0,
+   "def_HG": 5.1735e-06,
+   "urgencia": 0.0,
+   "banco": 0,
+   "tiempo_s": 1.7400536537,
+   "nodos": 44,
+   "brecha": 0.0,
+   "verificacion": "OK"
+  },
+  {
+   "escenario": "E1",
+   "trimestre": "Mar-May",
+   "metodo": "TCH",
+   "rellenos": 4,
+   "costo": 27025597.522600744,
+   "Z1": 2e-06,
+   "def_PAB": 0.0,
+   "def_HG": 5.1734e-06,
+   "urgencia": 0.0,
+   "banco": 0,
+   "tiempo_s": 3.3217122555,
+   "nodos": 112,
+   "brecha": 0.0,
+   "verificacion": "OK"
+  },
+  {
+   "escenario": "E2",
+   "trimestre": "Jun-Ago",
+   "metodo": "WS",
+   "rellenos": 4,
+   "costo": 59226824.97401049,
+   "Z1": 4922.3110558604,
+   "def_PAB": 81.0860965063,
+   "def_HG": 6536.0527089784,
+   "urgencia": 3360.0,
+   "banco": 1,
+   "tiempo_s": 1.5423092842,
+   "nodos": 1,
+   "brecha": 0.0,
+   "verificacion": "OK"
+  },
+  {
+   "escenario": "E2",
+   "trimestre": "Jun-Ago",
+   "metodo": "TCH",
+   "rellenos": 4,
+   "costo": 59226824.97401049,
+   "Z1": 4922.3110558604,
+   "def_PAB": 81.0860965063,
+   "def_HG": 6536.0527089784,
+   "urgencia": 3360.0,
+   "banco": 1,
+   "tiempo_s": 1.5423092842,
+   "nodos": 1,
+   "brecha": 0.0,
+   "verificacion": "OK"
+  },
+  {
+   "escenario": "E3",
+   "trimestre": "Sep-Nov",
+   "metodo": "WS",
+   "rellenos": 6,
+   "costo": 48372482.21209716,
+   "Z1": 2e-06,
+   "def_PAB": 6e-06,
+   "def_HG": 0.0,
+   "urgencia": 0.0,
+   "banco": 0,
+   "tiempo_s": 2.5280399323,
+   "nodos": 1,
+   "brecha": 0.0,
+   "verificacion": "OK"
+  },
+  {
+   "escenario": "E3",
+   "trimestre": "Sep-Nov",
+   "metodo": "TCH",
+   "rellenos": 6,
+   "costo": 48372482.21135805,
+   "Z1": 2e-06,
+   "def_PAB": 6e-06,
+   "def_HG": 0.0,
+   "urgencia": 0.0,
+   "banco": 0,
+   "tiempo_s": 2.3535730839,
+   "nodos": 1,
+   "brecha": 0.0,
+   "verificacion": "OK"
+  },
+  {
+   "escenario": "E4",
+   "trimestre": "Dic-Feb",
+   "metodo": "WS",
+   "rellenos": 5,
+   "costo": 30121404.736561265,
+   "Z1": 2e-06,
+   "def_PAB": 6.5799e-06,
+   "def_HG": 0.0,
+   "urgencia": 0.0,
+   "banco": 0,
+   "tiempo_s": 2.0114841461,
+   "nodos": 4,
+   "brecha": 0.0,
+   "verificacion": "OK"
+  },
+  {
+   "escenario": "E4",
+   "trimestre": "Dic-Feb",
+   "metodo": "TCH",
+   "rellenos": 5,
+   "costo": 30121404.736555032,
+   "Z1": 2e-06,
+   "def_PAB": 6.5799e-06,
+   "def_HG": 0.0,
+   "urgencia": 0.0,
+   "banco": 0,
+   "tiempo_s": 3.3209059238,
+   "nodos": 22,
+   "brecha": 0.0,
+   "verificacion": "OK"
+  }
+ ],
+ "frontera_barrido": [
+  {
+   "escenario": "E1",
+   "w_costo": 0.05,
+   "WS_rellenos": 3,
+   "TCH_rellenos": 3
+  },
+  {
+   "escenario": "E1",
+   "w_costo": 0.1,
+   "WS_rellenos": 3,
+   "TCH_rellenos": 3
+  },
+  {
+   "escenario": "E1",
+   "w_costo": 0.15,
+   "WS_rellenos": 3,
+   "TCH_rellenos": 3
+  },
+  {
+   "escenario": "E1",
+   "w_costo": 0.2,
+   "WS_rellenos": 3,
+   "TCH_rellenos": 3
+  },
+  {
+   "escenario": "E1",
+   "w_costo": 0.25,
+   "WS_rellenos": 3,
+   "TCH_rellenos": 3
+  },
+  {
+   "escenario": "E1",
+   "w_costo": 0.3,
+   "WS_rellenos": 3,
+   "TCH_rellenos": 3
+  },
+  {
+   "escenario": "E1",
+   "w_costo": 0.35,
+   "WS_rellenos": 4,
+   "TCH_rellenos": 4
+  },
+  {
+   "escenario": "E1",
+   "w_costo": 0.4,
+   "WS_rellenos": 4,
+   "TCH_rellenos": 4
+  },
+  {
+   "escenario": "E1",
+   "w_costo": 0.45,
+   "WS_rellenos": 4,
+   "TCH_rellenos": 4
+  },
+  {
+   "escenario": "E1",
+   "w_costo": 0.5,
+   "WS_rellenos": 4,
+   "TCH_rellenos": 4
+  },
+  {
+   "escenario": "E1",
+   "w_costo": 0.55,
+   "WS_rellenos": 4,
+   "TCH_rellenos": 4
+  },
+  {
+   "escenario": "E1",
+   "w_costo": 0.6,
+   "WS_rellenos": 4,
+   "TCH_rellenos": 4
+  },
+  {
+   "escenario": "E1",
+   "w_costo": 0.65,
+   "WS_rellenos": 4,
+   "TCH_rellenos": 4
+  },
+  {
+   "escenario": "E1",
+   "w_costo": 0.7,
+   "WS_rellenos": 4,
+   "TCH_rellenos": 4
+  },
+  {
+   "escenario": "E1",
+   "w_costo": 0.75,
+   "WS_rellenos": 4,
+   "TCH_rellenos": 4
+  },
+  {
+   "escenario": "E1",
+   "w_costo": 0.8,
+   "WS_rellenos": 4,
+   "TCH_rellenos": 4
+  },
+  {
+   "escenario": "E1",
+   "w_costo": 0.85,
+   "WS_rellenos": 4,
+   "TCH_rellenos": 4
+  },
+  {
+   "escenario": "E1",
+   "w_costo": 0.9,
+   "WS_rellenos": 4,
+   "TCH_rellenos": 4
+  },
+  {
+   "escenario": "E1",
+   "w_costo": 0.95,
+   "WS_rellenos": 5,
+   "TCH_rellenos": 4
+  },
+  {
+   "escenario": "E3",
+   "w_costo": 0.05,
+   "WS_rellenos": 5,
+   "TCH_rellenos": 5
+  },
+  {
+   "escenario": "E3",
+   "w_costo": 0.1,
+   "WS_rellenos": 5,
+   "TCH_rellenos": 5
+  },
+  {
+   "escenario": "E3",
+   "w_costo": 0.15,
+   "WS_rellenos": 5,
+   "TCH_rellenos": 5
+  },
+  {
+   "escenario": "E3",
+   "w_costo": 0.2,
+   "WS_rellenos": 5,
+   "TCH_rellenos": 5
+  },
+  {
+   "escenario": "E3",
+   "w_costo": 0.25,
+   "WS_rellenos": 5,
+   "TCH_rellenos": 5
+  },
+  {
+   "escenario": "E3",
+   "w_costo": 0.3,
+   "WS_rellenos": 6,
+   "TCH_rellenos": 6
+  },
+  {
+   "escenario": "E3",
+   "w_costo": 0.35,
+   "WS_rellenos": 6,
+   "TCH_rellenos": 6
+  },
+  {
+   "escenario": "E3",
+   "w_costo": 0.4,
+   "WS_rellenos": 6,
+   "TCH_rellenos": 6
+  },
+  {
+   "escenario": "E3",
+   "w_costo": 0.45,
+   "WS_rellenos": 6,
+   "TCH_rellenos": 6
+  },
+  {
+   "escenario": "E3",
+   "w_costo": 0.5,
+   "WS_rellenos": 6,
+   "TCH_rellenos": 6
+  },
+  {
+   "escenario": "E3",
+   "w_costo": 0.55,
+   "WS_rellenos": 6,
+   "TCH_rellenos": 6
+  },
+  {
+   "escenario": "E3",
+   "w_costo": 0.6,
+   "WS_rellenos": 6,
+   "TCH_rellenos": 6
+  },
+  {
+   "escenario": "E3",
+   "w_costo": 0.65,
+   "WS_rellenos": 6,
+   "TCH_rellenos": 6
+  },
+  {
+   "escenario": "E3",
+   "w_costo": 0.7,
+   "WS_rellenos": 6,
+   "TCH_rellenos": 6
+  },
+  {
+   "escenario": "E3",
+   "w_costo": 0.75,
+   "WS_rellenos": 6,
+   "TCH_rellenos": 6
+  },
+  {
+   "escenario": "E3",
+   "w_costo": 0.8,
+   "WS_rellenos": 6,
+   "TCH_rellenos": 6
+  },
+  {
+   "escenario": "E3",
+   "w_costo": 0.85,
+   "WS_rellenos": 6,
+   "TCH_rellenos": 6
+  },
+  {
+   "escenario": "E3",
+   "w_costo": 0.9,
+   "WS_rellenos": 7,
+   "TCH_rellenos": 6
+  },
+  {
+   "escenario": "E3",
+   "w_costo": 0.95,
+   "WS_rellenos": 8,
+   "TCH_rellenos": 7
+  },
+  {
+   "escenario": "E4",
+   "w_costo": 0.05,
+   "WS_rellenos": 4,
+   "TCH_rellenos": 4
+  },
+  {
+   "escenario": "E4",
+   "w_costo": 0.1,
+   "WS_rellenos": 4,
+   "TCH_rellenos": 4
+  },
+  {
+   "escenario": "E4",
+   "w_costo": 0.15,
+   "WS_rellenos": 4,
+   "TCH_rellenos": 4
+  },
+  {
+   "escenario": "E4",
+   "w_costo": 0.2,
+   "WS_rellenos": 4,
+   "TCH_rellenos": 4
+  },
+  {
+   "escenario": "E4",
+   "w_costo": 0.25,
+   "WS_rellenos": 4,
+   "TCH_rellenos": 4
+  },
+  {
+   "escenario": "E4",
+   "w_costo": 0.3,
+   "WS_rellenos": 4,
+   "TCH_rellenos": 4
+  },
+  {
+   "escenario": "E4",
+   "w_costo": 0.35,
+   "WS_rellenos": 4,
+   "TCH_rellenos": 4
+  },
+  {
+   "escenario": "E4",
+   "w_costo": 0.4,
+   "WS_rellenos": 4,
+   "TCH_rellenos": 4
+  },
+  {
+   "escenario": "E4",
+   "w_costo": 0.45,
+   "WS_rellenos": 4,
+   "TCH_rellenos": 4
+  },
+  {
+   "escenario": "E4",
+   "w_costo": 0.5,
+   "WS_rellenos": 4,
+   "TCH_rellenos": 4
+  },
+  {
+   "escenario": "E4",
+   "w_costo": 0.55,
+   "WS_rellenos": 5,
+   "TCH_rellenos": 5
+  },
+  {
+   "escenario": "E4",
+   "w_costo": 0.6,
+   "WS_rellenos": 5,
+   "TCH_rellenos": 5
+  },
+  {
+   "escenario": "E4",
+   "w_costo": 0.65,
+   "WS_rellenos": 5,
+   "TCH_rellenos": 5
+  },
+  {
+   "escenario": "E4",
+   "w_costo": 0.7,
+   "WS_rellenos": 5,
+   "TCH_rellenos": 5
+  },
+  {
+   "escenario": "E4",
+   "w_costo": 0.75,
+   "WS_rellenos": 5,
+   "TCH_rellenos": 5
+  },
+  {
+   "escenario": "E4",
+   "w_costo": 0.8,
+   "WS_rellenos": 5,
+   "TCH_rellenos": 5
+  },
+  {
+   "escenario": "E4",
+   "w_costo": 0.85,
+   "WS_rellenos": 5,
+   "TCH_rellenos": 5
+  },
+  {
+   "escenario": "E4",
+   "w_costo": 0.9,
+   "WS_rellenos": 5,
+   "TCH_rellenos": 5
+  },
+  {
+   "escenario": "E4",
+   "w_costo": 0.95,
+   "WS_rellenos": 5,
+   "TCH_rellenos": 5
+  }
+ ],
+ "evaluacion": [
+  {
+   "escenario": "E1",
+   "caso": "base",
+   "metodo": "WS",
+   "ventanas": 13000,
+   "replicas": 200,
+   "P_deficit": 0.1697692308,
+   "P_deficit_ic": 0.0209617664,
+   "P_def_UPC": 0.0083076923,
+   "P_def_UPC_ic": 0.0045612774,
+   "def_PAB": 0.3001896613,
+   "def_PAB_ic": 0.1567439626,
+   "def_HG": 78.4931548211,
+   "def_HG_ic": 14.3464208606,
+   "costo_MM": 24.5080482508,
+   "costo_MM_ic": 0.0415843459
+  },
+  {
+   "escenario": "E1",
+   "caso": "base",
+   "metodo": "TCH",
+   "ventanas": 13000,
+   "replicas": 200,
+   "P_deficit": 0.1697692308,
+   "P_deficit_ic": 0.0209617664,
+   "P_def_UPC": 0.0083076923,
+   "P_def_UPC_ic": 0.0045612774,
+   "def_PAB": 0.3001896613,
+   "def_PAB_ic": 0.1567439626,
+   "def_HG": 78.4931548211,
+   "def_HG_ic": 14.3464208606,
+   "costo_MM": 24.5080482508,
+   "costo_MM_ic": 0.0415843459
+  },
+  {
+   "escenario": "E2",
+   "caso": "base",
+   "metodo": "WS",
+   "ventanas": 13000,
+   "replicas": 200,
+   "P_deficit": 0.9983846154,
+   "P_deficit_ic": 0.001556728,
+   "P_def_UPC": 0.037,
+   "P_def_UPC_ic": 0.0102758954,
+   "def_PAB": 0.3202761418,
+   "def_PAB_ic": 0.081358657,
+   "def_HG": 2861.2202344416,
+   "def_HG_ic": 90.0757564934,
+   "costo_MM": 54.1500982218,
+   "costo_MM_ic": 0.0498805539
+  },
+  {
+   "escenario": "E2",
+   "caso": "base",
+   "metodo": "TCH",
+   "ventanas": 13000,
+   "replicas": 200,
+   "P_deficit": 0.9983846154,
+   "P_deficit_ic": 0.001556728,
+   "P_def_UPC": 0.037,
+   "P_def_UPC_ic": 0.0102758954,
+   "def_PAB": 0.3202761418,
+   "def_PAB_ic": 0.081358657,
+   "def_HG": 2861.2202344416,
+   "def_HG_ic": 90.0757564934,
+   "costo_MM": 54.1500982218,
+   "costo_MM_ic": 0.0498805539
+  },
+  {
+   "escenario": "E3",
+   "caso": "base",
+   "metodo": "WS",
+   "ventanas": 12800,
+   "replicas": 200,
+   "P_deficit": 0.641328125,
+   "P_deficit_ic": 0.0348022736,
+   "P_def_UPC": 0.0409375,
+   "P_def_UPC_ic": 0.0099723618,
+   "def_PAB": 9.4027957028,
+   "def_PAB_ic": 0.7095055901,
+   "def_HG": 770.893809159,
+   "def_HG_ic": 80.4286676037,
+   "costo_MM": 46.5839768472,
+   "costo_MM_ic": 0.0960747836
+  },
+  {
+   "escenario": "E3",
+   "caso": "base",
+   "metodo": "TCH",
+   "ventanas": 12800,
+   "replicas": 200,
+   "P_deficit": 0.641328125,
+   "P_deficit_ic": 0.0348022736,
+   "P_def_UPC": 0.0409375,
+   "P_def_UPC_ic": 0.0099723618,
+   "def_PAB": 9.4027958215,
+   "def_PAB_ic": 0.7095055996,
+   "def_HG": 770.893816386,
+   "def_HG_ic": 80.4286686441,
+   "costo_MM": 46.5839768706,
+   "costo_MM_ic": 0.0960747833
+  },
+  {
+   "escenario": "E4",
+   "caso": "base",
+   "metodo": "WS",
+   "ventanas": 12600,
+   "replicas": 200,
+   "P_deficit": 0.0,
+   "P_deficit_ic": 0.0,
+   "P_def_UPC": 0.0,
+   "P_def_UPC_ic": 0.0,
+   "def_PAB": 0.0,
+   "def_PAB_ic": 0.0,
+   "def_HG": 0.0,
+   "def_HG_ic": 0.0,
+   "costo_MM": 28.451425483,
+   "costo_MM_ic": 0.0767283821
+  },
+  {
+   "escenario": "E4",
+   "caso": "base",
+   "metodo": "TCH",
+   "ventanas": 12600,
+   "replicas": 200,
+   "P_deficit": 0.0,
+   "P_deficit_ic": 0.0,
+   "P_def_UPC": 0.0,
+   "P_def_UPC_ic": 0.0,
+   "def_PAB": 0.0,
+   "def_PAB_ic": 0.0,
+   "def_HG": 0.0,
+   "def_HG_ic": 0.0,
+   "costo_MM": 28.451425483,
+   "costo_MM_ic": 0.0767283821
+  }
+ ],
+ "comparacion_metodos": [
+  {
+   "escenario": "E1",
+   "indicador": "costo",
+   "dif_WS_menos_TCH": 2.43e-08,
+   "p": 1.0,
+   "r_rb": 0.0,
+   "p_holm": 1.0
+  },
+  {
+   "escenario": "E1",
+   "indicador": "def_HG",
+   "dif_WS_menos_TCH": 0.0,
+   "p": 1.0,
+   "r_rb": 0.0,
+   "p_holm": 1.0
+  },
+  {
+   "escenario": "E2",
+   "indicador": "costo",
+   "dif_WS_menos_TCH": 0.0,
+   "p": 1.0,
+   "r_rb": 0.0,
+   "p_holm": 1.0
+  },
+  {
+   "escenario": "E2",
+   "indicador": "def_HG",
+   "dif_WS_menos_TCH": 0.0,
+   "p": 1.0,
+   "r_rb": 0.0,
+   "p_holm": 1.0
+  },
+  {
+   "escenario": "E3",
+   "indicador": "costo",
+   "dif_WS_menos_TCH": -0.0234152539,
+   "p": 1.0,
+   "r_rb": 0.0,
+   "p_holm": 1.0
+  },
+  {
+   "escenario": "E3",
+   "indicador": "def_HG",
+   "dif_WS_menos_TCH": -7.2269e-06,
+   "p": 1.0,
+   "r_rb": 0.0,
+   "p_holm": 1.0
+  },
+  {
+   "escenario": "E4",
+   "indicador": "costo",
+   "dif_WS_menos_TCH": -3.01621e-05,
+   "p": 1.0,
+   "r_rb": 0.0,
+   "p_holm": 1.0
+  },
+  {
+   "escenario": "E4",
+   "indicador": "def_HG",
+   "dif_WS_menos_TCH": 0.0,
+   "p": 1.0,
+   "r_rb": 0.0,
+   "p_holm": 1.0
+  }
+ ],
+ "precision": [
+  {
+   "escenario": "E1",
+   "metodo": "WS",
+   "replicas": 200,
+   "P_deficit": 0.1697692308,
+   "semiancho": 0.0209617664,
+   "replicas_para_002": 218
+  },
+  {
+   "escenario": "E1",
+   "metodo": "TCH",
+   "replicas": 200,
+   "P_deficit": 0.1697692308,
+   "semiancho": 0.0209617664,
+   "replicas_para_002": 218
+  },
+  {
+   "escenario": "E2",
+   "metodo": "WS",
+   "replicas": 200,
+   "P_deficit": 0.9983846154,
+   "semiancho": 0.001556728,
+   "replicas_para_002": 2
+  },
+  {
+   "escenario": "E2",
+   "metodo": "TCH",
+   "replicas": 200,
+   "P_deficit": 0.9983846154,
+   "semiancho": 0.001556728,
+   "replicas_para_002": 2
+  },
+  {
+   "escenario": "E3",
+   "metodo": "WS",
+   "replicas": 200,
+   "P_deficit": 0.641328125,
+   "semiancho": 0.0348022736,
+   "replicas_para_002": 599
+  },
+  {
+   "escenario": "E3",
+   "metodo": "TCH",
+   "replicas": 200,
+   "P_deficit": 0.641328125,
+   "semiancho": 0.0348022736,
+   "replicas_para_002": 599
+  },
+  {
+   "escenario": "E4",
+   "metodo": "WS",
+   "replicas": 200,
+   "P_deficit": 0.0,
+   "semiancho": 0.0,
+   "replicas_para_002": 2
+  },
+  {
+   "escenario": "E4",
+   "metodo": "TCH",
+   "replicas": 200,
+   "P_deficit": 0.0,
+   "semiancho": 0.0,
+   "replicas_para_002": 2
+  }
+ ],
+ "referente": [
+  {
+   "escenario": "E1",
+   "Z1_ideal": 1e-06,
+   "Z1_nadir": 14263.8712771641,
+   "Z2_ideal_MM": 10.9180718777,
+   "Z2_nadir_MM": 26.9362645887,
+   "Z3_ideal": 2.0,
+   "Z3_nadir": 5.0,
+   "precio_pond": 3091.6900445851,
+   "precio_PAB": 1896.4804809979,
+   "precio_HG": 1195.2095635871,
+   "ref_rellenos": 4,
+   "ref_costo_MM": 27.0255965241,
+   "ref_def_PAB": 0.0,
+   "ref_def_HG": 0.0
+  },
+  {
+   "escenario": "E2",
+   "Z1_ideal": 4922.3061335546,
+   "Z1_nadir": 34402.8830614248,
+   "Z2_ideal_MM": 26.3243946119,
+   "Z2_nadir_MM": 59.2268354652,
+   "Z3_ideal": 2.0,
+   "Z3_nadir": 4.0,
+   "precio_pond": 3072.6421437334,
+   "precio_PAB": 768.1605359334,
+   "precio_HG": 2304.4816078001,
+   "ref_rellenos": 4,
+   "ref_costo_MM": 58.8966741843,
+   "ref_def_PAB": 103.8585523913,
+   "ref_def_HG": 6584.1997638755
+  },
+  {
+   "escenario": "E3",
+   "Z1_ideal": 1e-06,
+   "Z1_nadir": 38660.7850098534,
+   "Z2_ideal_MM": 19.9112326649,
+   "Z2_nadir_MM": 48.3043506989,
+   "Z3_ideal": 2.0,
+   "Z3_nadir": 8.0,
+   "precio_pond": 2021.9120655753,
+   "precio_PAB": 673.9706885251,
+   "precio_HG": 1347.9413770502,
+   "ref_rellenos": 5,
+   "ref_costo_MM": 48.8874924327,
+   "ref_def_PAB": 433.6149283836,
+   "ref_def_HG": 0.0
+  },
+  {
+   "escenario": "E4",
+   "Z1_ideal": 1e-06,
+   "Z1_nadir": 32361.1839580114,
+   "Z2_ideal_MM": 9.5509326252,
+   "Z2_nadir_MM": 30.121433858,
+   "Z3_ideal": 2.0,
+   "Z3_nadir": 5.0,
+   "precio_pond": 1750.0091364576,
+   "precio_PAB": 531.9272375204,
+   "precio_HG": 1218.0818989372,
+   "ref_rellenos": 4,
+   "ref_costo_MM": 30.3764795419,
+   "ref_def_PAB": 661.2432640716,
+   "ref_def_HG": 0.0
+  }
+ ],
+ "contraste_referente": [
+  {
+   "escenario": "E1",
+   "indicador": "deficit_m3",
+   "plan": 81.3880359233,
+   "referente": 81.3880359233,
+   "dif": 0.0,
+   "ic95": 0.0,
+   "W": null,
+   "p": 1.0,
+   "r_rb": 0.0,
+   "p_holm": 1.0,
+   "relevante": false
+  },
+  {
+   "escenario": "E1",
+   "indicador": "costo_MM",
+   "plan": 24.5080482508,
+   "referente": 24.5080482521,
+   "dif": 1.3e-09,
+   "ic95": 1.1e-09,
+   "W": null,
+   "p": 1.0,
+   "r_rb": 0.0,
+   "p_holm": 1.0,
+   "relevante": false
+  },
+  {
+   "escenario": "E2",
+   "indicador": "deficit_m3",
+   "plan": 2873.4303039342,
+   "referente": 2911.3715056839,
+   "dif": 37.9412017497,
+   "ic95": 0.3323007444,
+   "W": 0.0,
+   "p": 1.436146413e-34,
+   "r_rb": 1.0,
+   "p_holm": 1.14891713e-33,
+   "relevante": false
+  },
+  {
+   "escenario": "E2",
+   "indicador": "costo_MM",
+   "plan": 54.1500982218,
+   "referente": 53.8435598292,
+   "dif": -0.3065383925,
+   "ic95": 0.0006841645,
+   "W": 0.0,
+   "p": 1.436146413e-34,
+   "r_rb": -1.0,
+   "p_holm": 1.14891713e-33,
+   "relevante": false
+  },
+  {
+   "escenario": "E3",
+   "indicador": "deficit_m3",
+   "plan": 795.0385208774,
+   "referente": 1538.519231632,
+   "dif": 743.4807107546,
+   "ic95": 31.360581142,
+   "W": 0.0,
+   "p": 1.436146413e-34,
+   "r_rb": 1.0,
+   "p_holm": 1.14891713e-33,
+   "relevante": true
+  },
+  {
+   "escenario": "E3",
+   "indicador": "costo_MM",
+   "plan": 46.5839768472,
+   "referente": 44.9877915415,
+   "dif": -1.5961853057,
+   "ic95": 0.0373878857,
+   "W": 0.0,
+   "p": 1.436146413e-34,
+   "r_rb": -1.0,
+   "p_holm": 1.14891713e-33,
+   "relevante": true
+  },
+  {
+   "escenario": "E4",
+   "indicador": "deficit_m3",
+   "plan": 0.0,
+   "referente": 177.6691326996,
+   "dif": 177.6691326996,
+   "ic95": 25.9296785707,
+   "W": 0.0,
+   "p": 2.734887091e-31,
+   "r_rb": 1.0,
+   "p_holm": 8.204661273e-31,
+   "relevante": true
+  },
+  {
+   "escenario": "E4",
+   "indicador": "costo_MM",
+   "plan": 28.451425483,
+   "referente": 28.6962068629,
+   "dif": 0.24478138,
+   "ic95": 0.0081586522,
+   "W": 0.0,
+   "p": 1.436146413e-34,
+   "r_rb": 1.0,
+   "p_holm": 1.14891713e-33,
+   "relevante": false
+  }
+ ],
+ "referente_alternativo": [
+  {
+   "escenario": "E1",
+   "nadir_alt": 14325.7032298268,
+   "alt_def_PAB": 0.0,
+   "alt_def_HG": 0.0,
+   "alt_rellenos": 4,
+   "alt_costo_MM": 27.0255965241,
+   "alt_precio_PAB": 1888.2949775471,
+   "alt_precio_HG": 1190.0508540168
+  },
+  {
+   "escenario": "E2",
+   "nadir_alt": 34428.0711137944,
+   "alt_def_PAB": 120.3979611572,
+   "alt_def_HG": 6584.1997638755,
+   "alt_rellenos": 4,
+   "alt_costo_MM": 58.8839905685,
+   "alt_precio_PAB": 657.7718425667,
+   "alt_precio_HG": 1973.3155277
+  },
+  {
+   "escenario": "E3",
+   "nadir_alt": 38694.3850098534,
+   "alt_def_PAB": 433.6149283836,
+   "alt_def_HG": 0.0,
+   "alt_rellenos": 5,
+   "alt_costo_MM": 48.8874924327,
+   "alt_precio_PAB": 673.3854507496,
+   "alt_precio_HG": 1346.7709014992
+  },
+  {
+   "escenario": "E4",
+   "nadir_alt": 32391.8228069323,
+   "alt_def_PAB": 661.2432640716,
+   "alt_def_HG": 0.0,
+   "alt_rellenos": 4,
+   "alt_costo_MM": 30.3764795419,
+   "alt_precio_PAB": 531.4240969933,
+   "alt_precio_HG": 1216.9297369019
+  }
+ ],
+ "degradacion_z1": [
+  {
+   "escenario": "E1",
+   "Z1_estrella": 0.0,
+   "Z1_WS": 2e-06,
+   "Z1_TCH": 2e-06,
+   "degradacion": 2e-06
+  },
+  {
+   "escenario": "E2",
+   "Z1_estrella": 4922.3012112534,
+   "Z1_WS": 4922.3110558604,
+   "Z1_TCH": 4922.3110558604,
+   "degradacion": 0.009844607
+  },
+  {
+   "escenario": "E3",
+   "Z1_estrella": 0.0,
+   "Z1_WS": 2e-06,
+   "Z1_TCH": 2e-06,
+   "degradacion": 2e-06
+  },
+  {
+   "escenario": "E4",
+   "Z1_estrella": 0.0,
+   "Z1_WS": 2e-06,
+   "Z1_TCH": 2e-06,
+   "degradacion": 2e-06
+  }
+ ],
+ "traspaso": [
+  {
+   "escenario": "E1",
+   "opt_def_PAB": 0.0,
+   "opt_def_HG": 5.1735e-06,
+   "opt_costo_MM": 27.0255975226,
+   "sim_def_UPC": 0.0,
+   "sim_def_PAB": 0.0,
+   "sim_def_HG": 226.1324984792,
+   "sim_costo_MM": 25.2593632781
+  },
+  {
+   "escenario": "E2",
+   "opt_def_PAB": 81.0860965063,
+   "opt_def_HG": 6536.0527089784,
+   "opt_costo_MM": 59.226824974,
+   "sim_def_UPC": 323.9004197933,
+   "sim_def_PAB": 8.9715579268,
+   "sim_def_HG": 4920.8960179423,
+   "sim_costo_MM": 54.7519894813
+  },
+  {
+   "escenario": "E3",
+   "opt_def_PAB": 6e-06,
+   "opt_def_HG": 0.0,
+   "opt_costo_MM": 48.3724822121,
+   "sim_def_UPC": 0.0,
+   "sim_def_PAB": 30.3128402274,
+   "sim_def_HG": 1810.2704464095,
+   "sim_costo_MM": 47.8980489799
+  },
+  {
+   "escenario": "E4",
+   "opt_def_PAB": 6.5799e-06,
+   "opt_def_HG": 0.0,
+   "opt_costo_MM": 30.1214047366,
+   "sim_def_UPC": 0.0,
+   "sim_def_PAB": 0.0,
+   "sim_def_HG": 0.0,
+   "sim_costo_MM": 29.7222325522
+  }
+ ],
+ "suspension": [
+  {
+   "escenario": "E1",
+   "caso": "Suspensión T2",
+   "metodo": "WS sin previsión",
+   "ventanas": 13000,
+   "replicas": 200,
+   "P_deficit": 1.0,
+   "P_deficit_ic": 0.0,
+   "P_def_UPC": 1.0,
+   "P_def_UPC_ic": 0.0,
+   "def_PAB": 215.1079648303,
+   "def_PAB_ic": 1.6136188723,
+   "def_HG": 7787.1032547993,
+   "def_HG_ic": 79.2585238501,
+   "costo_MM": 19.5882759787,
+   "costo_MM_ic": 0.0106890463
+  },
+  {
+   "escenario": "E1",
+   "caso": "Suspensión T2",
+   "metodo": "TCH sin previsión",
+   "ventanas": 13000,
+   "replicas": 200,
+   "P_deficit": 1.0,
+   "P_deficit_ic": 0.0,
+   "P_def_UPC": 1.0,
+   "P_def_UPC_ic": 0.0,
+   "def_PAB": 215.1079648303,
+   "def_PAB_ic": 1.6136188723,
+   "def_HG": 7787.103254798,
+   "def_HG_ic": 79.2585238498,
+   "costo_MM": 19.5882759787,
+   "costo_MM_ic": 0.0106890463
+  },
+  {
+   "escenario": "E1",
+   "caso": "Suspensión T2",
+   "metodo": "WS reoptimizado",
+   "ventanas": 13000,
+   "replicas": 200,
+   "P_deficit": 0.0008461538,
+   "P_deficit_ic": 0.0016685786,
+   "P_def_UPC": 0.0,
+   "P_def_UPC_ic": 0.0,
+   "def_PAB": 0.0,
+   "def_PAB_ic": 0.0,
+   "def_HG": 0.5575462914,
+   "def_HG_ic": 1.099457058,
+   "costo_MM": 25.7010098817,
+   "costo_MM_ic": 0.059210566
+  },
+  {
+   "escenario": "E2",
+   "caso": "Suspensión T2",
+   "metodo": "WS sin previsión",
+   "ventanas": 13000,
+   "replicas": 200,
+   "P_deficit": 0.9983846154,
+   "P_deficit_ic": 0.001556728,
+   "P_def_UPC": 0.037,
+   "P_def_UPC_ic": 0.0102758954,
+   "def_PAB": 0.3202761418,
+   "def_PAB_ic": 0.081358657,
+   "def_HG": 2861.2202344416,
+   "def_HG_ic": 90.0757564934,
+   "costo_MM": 54.1500982218,
+   "costo_MM_ic": 0.0498805539
+  },
+  {
+   "escenario": "E2",
+   "caso": "Suspensión T2",
+   "metodo": "TCH sin previsión",
+   "ventanas": 13000,
+   "replicas": 200,
+   "P_deficit": 0.9983846154,
+   "P_deficit_ic": 0.001556728,
+   "P_def_UPC": 0.037,
+   "P_def_UPC_ic": 0.0102758954,
+   "def_PAB": 0.3202761418,
+   "def_PAB_ic": 0.081358657,
+   "def_HG": 2861.2202344416,
+   "def_HG_ic": 90.0757564934,
+   "costo_MM": 54.1500982218,
+   "costo_MM_ic": 0.0498805539
+  },
+  {
+   "escenario": "E2",
+   "caso": "Suspensión T2",
+   "metodo": "WS reoptimizado",
+   "ventanas": 13000,
+   "replicas": 200,
+   "P_deficit": 0.9983846154,
+   "P_deficit_ic": 0.001556728,
+   "P_def_UPC": 0.037,
+   "P_def_UPC_ic": 0.0102758954,
+   "def_PAB": 0.3202761418,
+   "def_PAB_ic": 0.081358657,
+   "def_HG": 2861.2202344416,
+   "def_HG_ic": 90.0757564934,
+   "costo_MM": 54.1500982218,
+   "costo_MM_ic": 0.0498805539
+  },
+  {
+   "escenario": "E3",
+   "caso": "Suspensión T2",
+   "metodo": "WS sin previsión",
+   "ventanas": 12800,
+   "replicas": 200,
+   "P_deficit": 1.0,
+   "P_deficit_ic": 0.0,
+   "P_def_UPC": 1.0,
+   "P_def_UPC_ic": 0.0,
+   "def_PAB": 80.963343489,
+   "def_PAB_ic": 0.8648235124,
+   "def_HG": 13855.992316251,
+   "def_HG_ic": 114.9940385256,
+   "costo_MM": 39.345196339,
+   "costo_MM_ic": 0.0536925363
+  },
+  {
+   "escenario": "E3",
+   "caso": "Suspensión T2",
+   "metodo": "TCH sin previsión",
+   "ventanas": 12800,
+   "replicas": 200,
+   "P_deficit": 1.0,
+   "P_deficit_ic": 0.0,
+   "P_def_UPC": 1.0,
+   "P_def_UPC_ic": 0.0,
+   "def_PAB": 80.9633436266,
+   "def_PAB_ic": 0.8648235263,
+   "def_HG": 13855.9923240806,
+   "def_HG_ic": 114.9940395081,
+   "costo_MM": 39.3451963622,
+   "costo_MM_ic": 0.053692536
+  },
+  {
+   "escenario": "E3",
+   "caso": "Suspensión T2",
+   "metodo": "WS reoptimizado",
+   "ventanas": 12800,
+   "replicas": 200,
+   "P_deficit": 0.994609375,
+   "P_deficit_ic": 0.0021355714,
+   "P_def_UPC": 0.0009375,
+   "P_def_UPC_ic": 0.0006781556,
+   "def_PAB": 0.1342481344,
+   "def_PAB_ic": 0.0433572915,
+   "def_HG": 1714.3197021093,
+   "def_HG_ic": 70.5805449338,
+   "costo_MM": 49.6181420086,
+   "costo_MM_ic": 0.0487082901
+  },
+  {
+   "escenario": "E4",
+   "caso": "Suspensión T2",
+   "metodo": "WS sin previsión",
+   "ventanas": 12600,
+   "replicas": 200,
+   "P_deficit": 1.0,
+   "P_deficit_ic": 0.0,
+   "P_def_UPC": 1.0,
+   "P_def_UPC_ic": 0.0,
+   "def_PAB": 111.3784823397,
+   "def_PAB_ic": 1.8043865133,
+   "def_HG": 5859.9989103217,
+   "def_HG_ic": 107.1799373592,
+   "costo_MM": 24.1182740367,
+   "costo_MM_ic": 0.0091310601
+  },
+  {
+   "escenario": "E4",
+   "caso": "Suspensión T2",
+   "metodo": "TCH sin previsión",
+   "ventanas": 12600,
+   "replicas": 200,
+   "P_deficit": 1.0,
+   "P_deficit_ic": 0.0,
+   "P_def_UPC": 1.0,
+   "P_def_UPC_ic": 0.0,
+   "def_PAB": 111.3784823298,
+   "def_PAB_ic": 1.8043865126,
+   "def_HG": 5859.9989101187,
+   "def_HG_ic": 107.1799373388,
+   "costo_MM": 24.1182740372,
+   "costo_MM_ic": 0.0091310601
+  },
+  {
+   "escenario": "E4",
+   "caso": "Suspensión T2",
+   "metodo": "WS reoptimizado",
+   "ventanas": 12600,
+   "replicas": 200,
+   "P_deficit": 0.2883333333,
+   "P_deficit_ic": 0.032005324,
+   "P_def_UPC": 0.0170634921,
+   "P_def_UPC_ic": 0.0060925335,
+   "def_PAB": 7.5346210615,
+   "def_PAB_ic": 0.9304722425,
+   "def_HG": 197.9433309093,
+   "def_HG_ic": 31.9292298223,
+   "costo_MM": 29.7720285658,
+   "costo_MM_ic": 0.0670943491
+  },
+  {
+   "escenario": "E1",
+   "caso": "Suspensión T1",
+   "metodo": "WS sin previsión",
+   "ventanas": 13000,
+   "replicas": 200,
+   "P_deficit": 0.1697692308,
+   "P_deficit_ic": 0.0209617664,
+   "P_def_UPC": 0.0083076923,
+   "P_def_UPC_ic": 0.0045612774,
+   "def_PAB": 0.3001896613,
+   "def_PAB_ic": 0.1567439626,
+   "def_HG": 78.4931548211,
+   "def_HG_ic": 14.3464208606,
+   "costo_MM": 24.5080482508,
+   "costo_MM_ic": 0.0415843459
+  },
+  {
+   "escenario": "E1",
+   "caso": "Suspensión T1",
+   "metodo": "TCH sin previsión",
+   "ventanas": 13000,
+   "replicas": 200,
+   "P_deficit": 0.1697692308,
+   "P_deficit_ic": 0.0209617664,
+   "P_def_UPC": 0.0083076923,
+   "P_def_UPC_ic": 0.0045612774,
+   "def_PAB": 0.3001896613,
+   "def_PAB_ic": 0.1567439626,
+   "def_HG": 78.4931548211,
+   "def_HG_ic": 14.3464208606,
+   "costo_MM": 24.5080482508,
+   "costo_MM_ic": 0.0415843459
+  },
+  {
+   "escenario": "E1",
+   "caso": "Suspensión T1",
+   "metodo": "WS reoptimizado",
+   "ventanas": 13000,
+   "replicas": 200,
+   "P_deficit": 0.1697692308,
+   "P_deficit_ic": 0.0209617664,
+   "P_def_UPC": 0.0083076923,
+   "P_def_UPC_ic": 0.0045612774,
+   "def_PAB": 0.3001896613,
+   "def_PAB_ic": 0.1567439626,
+   "def_HG": 78.4931548211,
+   "def_HG_ic": 14.3464208606,
+   "costo_MM": 24.5080482508,
+   "costo_MM_ic": 0.0415843459
+  },
+  {
+   "escenario": "E2",
+   "caso": "Suspensión T1",
+   "metodo": "WS sin previsión",
+   "ventanas": 13000,
+   "replicas": 200,
+   "P_deficit": 0.9983846154,
+   "P_deficit_ic": 0.001556728,
+   "P_def_UPC": 0.037,
+   "P_def_UPC_ic": 0.0102758954,
+   "def_PAB": 0.3202761418,
+   "def_PAB_ic": 0.081358657,
+   "def_HG": 2861.2202344416,
+   "def_HG_ic": 90.0757564934,
+   "costo_MM": 54.1500982218,
+   "costo_MM_ic": 0.0498805539
+  },
+  {
+   "escenario": "E2",
+   "caso": "Suspensión T1",
+   "metodo": "TCH sin previsión",
+   "ventanas": 13000,
+   "replicas": 200,
+   "P_deficit": 0.9983846154,
+   "P_deficit_ic": 0.001556728,
+   "P_def_UPC": 0.037,
+   "P_def_UPC_ic": 0.0102758954,
+   "def_PAB": 0.3202761418,
+   "def_PAB_ic": 0.081358657,
+   "def_HG": 2861.2202344416,
+   "def_HG_ic": 90.0757564934,
+   "costo_MM": 54.1500982218,
+   "costo_MM_ic": 0.0498805539
+  },
+  {
+   "escenario": "E2",
+   "caso": "Suspensión T1",
+   "metodo": "WS reoptimizado",
+   "ventanas": 13000,
+   "replicas": 200,
+   "P_deficit": 0.9983846154,
+   "P_deficit_ic": 0.001556728,
+   "P_def_UPC": 0.037,
+   "P_def_UPC_ic": 0.0102758954,
+   "def_PAB": 0.3202761418,
+   "def_PAB_ic": 0.081358657,
+   "def_HG": 2861.2202344416,
+   "def_HG_ic": 90.0757564934,
+   "costo_MM": 54.1500982218,
+   "costo_MM_ic": 0.0498805539
+  },
+  {
+   "escenario": "E3",
+   "caso": "Suspensión T1",
+   "metodo": "WS sin previsión",
+   "ventanas": 12800,
+   "replicas": 200,
+   "P_deficit": 1.0,
+   "P_deficit_ic": 0.0,
+   "P_def_UPC": 1.0,
+   "P_def_UPC_ic": 0.0,
+   "def_PAB": 80.1607080756,
+   "def_PAB_ic": 1.4618212434,
+   "def_HG": 7471.7624717527,
+   "def_HG_ic": 154.6918789777,
+   "costo_MM": 40.4191319901,
+   "costo_MM_ic": 0.0371294604
+  },
+  {
+   "escenario": "E3",
+   "caso": "Suspensión T1",
+   "metodo": "TCH sin previsión",
+   "ventanas": 12800,
+   "replicas": 200,
+   "P_deficit": 1.0,
+   "P_deficit_ic": 0.0,
+   "P_def_UPC": 1.0,
+   "P_def_UPC_ic": 0.0,
+   "def_PAB": 80.1607080756,
+   "def_PAB_ic": 1.4618212434,
+   "def_HG": 7471.7624717527,
+   "def_HG_ic": 154.6918789777,
+   "costo_MM": 40.4191320257,
+   "costo_MM_ic": 0.0371294604
+  },
+  {
+   "escenario": "E3",
+   "caso": "Suspensión T1",
+   "metodo": "WS reoptimizado",
+   "ventanas": 12800,
+   "replicas": 200,
+   "P_deficit": 0.7078125,
+   "P_deficit_ic": 0.0318293072,
+   "P_def_UPC": 0.10546875,
+   "P_def_UPC_ic": 0.0177481567,
+   "def_PAB": 9.5640446876,
+   "def_PAB_ic": 0.5243043318,
+   "def_HG": 924.9019755707,
+   "def_HG_ic": 78.4342301095,
+   "costo_MM": 46.4308459127,
+   "costo_MM_ic": 0.085001674
+  },
+  {
+   "escenario": "E4",
+   "caso": "Suspensión T1",
+   "metodo": "WS sin previsión",
+   "ventanas": 12600,
+   "replicas": 200,
+   "P_deficit": 0.0,
+   "P_deficit_ic": 0.0,
+   "P_def_UPC": 0.0,
+   "P_def_UPC_ic": 0.0,
+   "def_PAB": 0.0,
+   "def_PAB_ic": 0.0,
+   "def_HG": 0.0,
+   "def_HG_ic": 0.0,
+   "costo_MM": 28.451425483,
+   "costo_MM_ic": 0.0767283821
+  },
+  {
+   "escenario": "E4",
+   "caso": "Suspensión T1",
+   "metodo": "TCH sin previsión",
+   "ventanas": 12600,
+   "replicas": 200,
+   "P_deficit": 0.0,
+   "P_deficit_ic": 0.0,
+   "P_def_UPC": 0.0,
+   "P_def_UPC_ic": 0.0,
+   "def_PAB": 0.0,
+   "def_PAB_ic": 0.0,
+   "def_HG": 0.0,
+   "def_HG_ic": 0.0,
+   "costo_MM": 28.451425483,
+   "costo_MM_ic": 0.0767283821
+  },
+  {
+   "escenario": "E4",
+   "caso": "Suspensión T1",
+   "metodo": "WS reoptimizado",
+   "ventanas": 12600,
+   "replicas": 200,
+   "P_deficit": 0.0,
+   "P_deficit_ic": 0.0,
+   "P_def_UPC": 0.0,
+   "P_def_UPC_ic": 0.0,
+   "def_PAB": 0.0,
+   "def_PAB_ic": 0.0,
+   "def_HG": 0.0,
+   "def_HG_ic": 0.0,
+   "costo_MM": 28.4514312757,
+   "costo_MM_ic": 0.0767290598
+  }
+ ],
+ "suspension_planes": [
+  {
+   "estanque": "T2",
+   "escenario": "E1",
+   "Z1_con_corte": 0.0,
+   "rellenos_T1": [
+    28
+   ],
+   "rellenos_T2": [
+    5,
+    15,
+    23
+   ]
+  },
+  {
+   "estanque": "T2",
+   "escenario": "E2",
+   "Z1_con_corte": 4922.3012112534,
+   "rellenos_T1": [
+    6,
+    20
+   ],
+   "rellenos_T2": [
+    5,
+    19
+   ]
+  },
+  {
+   "estanque": "T2",
+   "escenario": "E3",
+   "Z1_con_corte": 593.7786042827,
+   "rellenos_T1": [
+    5,
+    12,
+    19,
+    27
+   ],
+   "rellenos_T2": [
+    5,
+    15,
+    24
+   ]
+  },
+  {
+   "estanque": "T2",
+   "escenario": "E4",
+   "Z1_con_corte": 0.0,
+   "rellenos_T1": [
+    28
+   ],
+   "rellenos_T2": [
+    4,
+    15,
+    23
+   ]
+  },
+  {
+   "estanque": "T1",
+   "escenario": "E1",
+   "Z1_con_corte": 0.0,
+   "rellenos_T1": [
+    28
+   ],
+   "rellenos_T2": [
+    4,
+    13,
+    23
+   ]
+  },
+  {
+   "estanque": "T1",
+   "escenario": "E2",
+   "Z1_con_corte": 4922.301211253,
+   "rellenos_T1": [
+    6,
+    20
+   ],
+   "rellenos_T2": [
+    5,
+    19
+   ]
+  },
+  {
+   "estanque": "T1",
+   "escenario": "E3",
+   "Z1_con_corte": 0.0,
+   "rellenos_T1": [
+    7,
+    22
+   ],
+   "rellenos_T2": [
+    4,
+    11,
+    18,
+    25
+   ]
+  },
+  {
+   "estanque": "T1",
+   "escenario": "E4",
+   "Z1_con_corte": 0.0,
+   "rellenos_T1": [
+    28
+   ],
+   "rellenos_T2": [
+    3,
+    11,
+    18,
+    25
+   ]
+  }
+ ],
+ "variabilidad_4anios": [
+  {
+   "escenario": "E1",
+   "caso": "sigma x 1,5",
+   "metodo": "WS",
+   "ventanas": 13000,
+   "replicas": 200,
+   "P_deficit": 0.2427692308,
+   "P_deficit_ic": 0.026514383,
+   "P_def_UPC": 0.0381538462,
+   "P_def_UPC_ic": 0.0098481016,
+   "def_PAB": 1.3991268725,
+   "def_PAB_ic": 0.3669784046,
+   "def_HG": 161.993716214,
+   "def_HG_ic": 24.268474165,
+   "costo_MM": 24.4602333128,
+   "costo_MM_ic": 0.0622851693
+  },
+  {
+   "escenario": "E1",
+   "caso": "sigma x 1,5",
+   "metodo": "TCH",
+   "ventanas": 13000,
+   "replicas": 200,
+   "P_deficit": 0.2427692308,
+   "P_deficit_ic": 0.026514383,
+   "P_def_UPC": 0.0381538462,
+   "P_def_UPC_ic": 0.0098481016,
+   "def_PAB": 1.3991268725,
+   "def_PAB_ic": 0.3669784046,
+   "def_HG": 161.993716214,
+   "def_HG_ic": 24.268474165,
+   "costo_MM": 24.4602333128,
+   "costo_MM_ic": 0.0622851693
+  },
+  {
+   "escenario": "E1",
+   "caso": "4 años con epidemias",
+   "metodo": "WS",
+   "ventanas": 20460,
+   "replicas": 60,
+   "P_deficit": 0.2594819159,
+   "P_deficit_ic": 0.0272551502,
+   "P_def_UPC": 0.0217008798,
+   "P_def_UPC_ic": 0.0065616854,
+   "def_PAB": 0.8045468214,
+   "def_PAB_ic": 0.2418617866,
+   "def_HG": 147.0393575475,
+   "def_HG_ic": 20.3724695563,
+   "costo_MM": 24.664866965,
+   "costo_MM_ic": 0.0513792135
+  },
+  {
+   "escenario": "E1",
+   "caso": "4 años con epidemias",
+   "metodo": "TCH",
+   "ventanas": 20460,
+   "replicas": 60,
+   "P_deficit": 0.2594819159,
+   "P_deficit_ic": 0.0272551502,
+   "P_def_UPC": 0.0217008798,
+   "P_def_UPC_ic": 0.0065616854,
+   "def_PAB": 0.8045468214,
+   "def_PAB_ic": 0.2418617866,
+   "def_HG": 147.0393575475,
+   "def_HG_ic": 20.3724695563,
+   "costo_MM": 24.664866965,
+   "costo_MM_ic": 0.0513792135
+  },
+  {
+   "escenario": "E2",
+   "caso": "sigma x 1,5",
+   "metodo": "WS",
+   "ventanas": 13000,
+   "replicas": 200,
+   "P_deficit": 0.9819230769,
+   "P_deficit_ic": 0.0075651768,
+   "P_def_UPC": 0.059,
+   "P_def_UPC_ic": 0.012886996,
+   "def_PAB": 0.5038302706,
+   "def_PAB_ic": 0.104586476,
+   "def_HG": 2956.759136072,
+   "def_HG_ic": 130.6932003029,
+   "costo_MM": 53.9786542496,
+   "costo_MM_ic": 0.0728016579
+  },
+  {
+   "escenario": "E2",
+   "caso": "sigma x 1,5",
+   "metodo": "TCH",
+   "ventanas": 13000,
+   "replicas": 200,
+   "P_deficit": 0.9819230769,
+   "P_deficit_ic": 0.0075651768,
+   "P_def_UPC": 0.059,
+   "P_def_UPC_ic": 0.012886996,
+   "def_PAB": 0.5038302706,
+   "def_PAB_ic": 0.104586476,
+   "def_HG": 2956.759136072,
+   "def_HG_ic": 130.6932003029,
+   "costo_MM": 53.9786542496,
+   "costo_MM_ic": 0.0728016579
+  },
+  {
+   "escenario": "E2",
+   "caso": "4 años con epidemias",
+   "metodo": "WS",
+   "ventanas": 20460,
+   "replicas": 60,
+   "P_deficit": 0.9994134897,
+   "P_deficit_ic": 0.000620637,
+   "P_def_UPC": 0.1704301075,
+   "P_def_UPC_ic": 0.0335092585,
+   "def_PAB": 5.0157798894,
+   "def_PAB_ic": 1.5246524321,
+   "def_HG": 3992.5106421884,
+   "def_HG_ic": 328.2771775984,
+   "costo_MM": 54.4689246846,
+   "costo_MM_ic": 0.0587746685
+  },
+  {
+   "escenario": "E2",
+   "caso": "4 años con epidemias",
+   "metodo": "TCH",
+   "ventanas": 20460,
+   "replicas": 60,
+   "P_deficit": 0.9994134897,
+   "P_deficit_ic": 0.000620637,
+   "P_def_UPC": 0.1704301075,
+   "P_def_UPC_ic": 0.0335092585,
+   "def_PAB": 5.0157798894,
+   "def_PAB_ic": 1.5246524321,
+   "def_HG": 3992.5106421884,
+   "def_HG_ic": 328.2771775984,
+   "costo_MM": 54.4689246846,
+   "costo_MM_ic": 0.0587746685
+  },
+  {
+   "escenario": "E3",
+   "caso": "sigma x 1,5",
+   "metodo": "WS",
+   "ventanas": 12800,
+   "replicas": 200,
+   "P_deficit": 0.619765625,
+   "P_deficit_ic": 0.0361285954,
+   "P_def_UPC": 0.057265625,
+   "P_def_UPC_ic": 0.0122592876,
+   "def_PAB": 9.5089405065,
+   "def_PAB_ic": 0.7760595617,
+   "def_HG": 843.3423701749,
+   "def_HG_ic": 90.0840771421,
+   "costo_MM": 46.3075943058,
+   "costo_MM_ic": 0.128329709
+  },
+  {
+   "escenario": "E3",
+   "caso": "sigma x 1,5",
+   "metodo": "TCH",
+   "ventanas": 12800,
+   "replicas": 200,
+   "P_deficit": 0.619765625,
+   "P_deficit_ic": 0.0361285954,
+   "P_def_UPC": 0.057265625,
+   "P_def_UPC_ic": 0.0122592876,
+   "def_PAB": 9.5089406393,
+   "def_PAB_ic": 0.7760595744,
+   "def_HG": 843.3423791006,
+   "def_HG_ic": 90.0840783179,
+   "costo_MM": 46.307594328,
+   "costo_MM_ic": 0.1283297088
+  },
+  {
+   "escenario": "E3",
+   "caso": "4 años con epidemias",
+   "metodo": "WS",
+   "ventanas": 20220,
+   "replicas": 60,
+   "P_deficit": 0.7632542038,
+   "P_deficit_ic": 0.0298366288,
+   "P_def_UPC": 0.162363996,
+   "P_def_UPC_ic": 0.041842659,
+   "def_PAB": 21.4351619803,
+   "def_PAB_ic": 2.7936042965,
+   "def_HG": 1723.8967852592,
+   "def_HG_ic": 309.1244362097,
+   "costo_MM": 47.1128316348,
+   "costo_MM_ic": 0.1111849449
+  },
+  {
+   "escenario": "E3",
+   "caso": "4 años con epidemias",
+   "metodo": "TCH",
+   "ventanas": 20220,
+   "replicas": 60,
+   "P_deficit": 0.7632542038,
+   "P_deficit_ic": 0.0298366288,
+   "P_def_UPC": 0.162363996,
+   "P_def_UPC_ic": 0.041842659,
+   "def_PAB": 21.4351622567,
+   "def_PAB_ic": 2.7936043064,
+   "def_HG": 1723.8967976455,
+   "def_HG_ic": 309.1244375788,
+   "costo_MM": 47.1128316553,
+   "costo_MM_ic": 0.1111849441
+  },
+  {
+   "escenario": "E4",
+   "caso": "sigma x 1,5",
+   "metodo": "WS",
+   "ventanas": 12600,
+   "replicas": 200,
+   "P_deficit": 0.0029365079,
+   "P_deficit_ic": 0.0032841966,
+   "P_def_UPC": 7.93651e-05,
+   "P_def_UPC_ic": 0.0001565045,
+   "def_PAB": 0.0680425382,
+   "def_PAB_ic": 0.0764545792,
+   "def_HG": 1.8992449867,
+   "def_HG_ic": 2.7835585964,
+   "costo_MM": 28.3620215266,
+   "costo_MM_ic": 0.1045239644
+  },
+  {
+   "escenario": "E4",
+   "caso": "sigma x 1,5",
+   "metodo": "TCH",
+   "ventanas": 12600,
+   "replicas": 200,
+   "P_deficit": 0.0029365079,
+   "P_deficit_ic": 0.0032841966,
+   "P_def_UPC": 7.93651e-05,
+   "P_def_UPC_ic": 0.0001565045,
+   "def_PAB": 0.068042538,
+   "def_PAB_ic": 0.0764545791,
+   "def_HG": 1.8992449841,
+   "def_HG_ic": 2.7835585941,
+   "costo_MM": 28.3620215267,
+   "costo_MM_ic": 0.1045239644
+  },
+  {
+   "escenario": "E4",
+   "caso": "4 años con epidemias",
+   "metodo": "WS",
+   "ventanas": 19980,
+   "replicas": 60,
+   "P_deficit": 5.00501e-05,
+   "P_deficit_ic": 0.0001001499,
+   "P_def_UPC": 0.0,
+   "P_def_UPC_ic": 0.0,
+   "def_PAB": 0.0015118945,
+   "def_PAB_ic": 0.003025294,
+   "def_HG": 0.0013288097,
+   "def_HG_ic": 0.002658942,
+   "costo_MM": 28.8280447078,
+   "costo_MM_ic": 0.0782532797
+  },
+  {
+   "escenario": "E4",
+   "caso": "4 años con epidemias",
+   "metodo": "TCH",
+   "ventanas": 19980,
+   "replicas": 60,
+   "P_deficit": 5.00501e-05,
+   "P_deficit_ic": 0.0001001499,
+   "P_def_UPC": 0.0,
+   "P_def_UPC_ic": 0.0,
+   "def_PAB": 0.0015118945,
+   "def_PAB_ic": 0.003025294,
+   "def_HG": 0.0013288096,
+   "def_HG_ic": 0.0026589419,
+   "costo_MM": 28.8280447079,
+   "costo_MM_ic": 0.0782532797
+  }
+ ],
+ "variabilidad_pareada": [
+  {
+   "escenario": "E1",
+   "dP_deficit": 0.073,
+   "dP_ic": 0.0094332142,
+   "d_deficit_m3": 97.2518433182,
+   "d_deficit_ic": 14.0974869103,
+   "replicas": 200
+  },
+  {
+   "escenario": "E2",
+   "dP_deficit": -0.0164615385,
+   "dP_ic": 0.0068058926,
+   "d_deficit_m3": 105.1937816217,
+   "d_deficit_ic": 43.9791053345,
+   "replicas": 200
+  },
+  {
+   "escenario": "E3",
+   "dP_deficit": -0.0215625,
+   "dP_ic": 0.0060394392,
+   "d_deficit_m3": 80.9488105661,
+   "d_deficit_ic": 14.5011052538,
+   "replicas": 200
+  },
+  {
+   "escenario": "E4",
+   "dP_deficit": 0.0029365079,
+   "dP_ic": 0.0032841966,
+   "d_deficit_m3": 1.9765201932,
+   "d_deficit_ic": 2.8755464881,
+   "replicas": 200
+  }
+ ],
+ "sin_evaporacion": [
+  {
+   "escenario": "E1",
+   "rellenos": 4,
+   "costo_MM": 26.3762543342,
+   "Z1": 2e-06,
+   "diseno_def_PAB": 0.0,
+   "diseno_def_HG": 5.1735e-06,
+   "sim_P_deficit": 0.1107692308,
+   "sim_P_deficit_ic": 0.0173252613,
+   "sim_P_def_UPC": 0.0050769231,
+   "sim_P_def_UPC_ic": 0.0037318144,
+   "sim_def_PAB": 0.1840121756,
+   "sim_def_PAB_ic": 0.1294745067,
+   "sim_def_HG": 47.7413240479,
+   "sim_def_HG_ic": 11.0741043217,
+   "sim_costo_MM": 23.2900364073,
+   "sim_costo_MM_ic": 0.042836226
+  },
+  {
+   "escenario": "E2",
+   "rellenos": 4,
+   "costo_MM": 59.0080848679,
+   "Z1": 4141.7715098228,
+   "diseno_def_PAB": 81.067461671,
+   "diseno_def_HG": 5495.3395258734,
+   "sim_P_deficit": 0.9935384615,
+   "sim_P_deficit_ic": 0.0035491888,
+   "sim_P_def_UPC": 0.0171538462,
+   "sim_P_def_UPC_ic": 0.0060872595,
+   "sim_def_PAB": 0.1581659155,
+   "sim_def_PAB_ic": 0.0512955302,
+   "sim_def_HG": 2519.9930646108,
+   "sim_def_HG_ic": 89.0713222026,
+   "sim_costo_MM": 53.7982961525,
+   "sim_costo_MM_ic": 0.0533244251
+  },
+  {
+   "escenario": "E3",
+   "rellenos": 6,
+   "costo_MM": 47.7285317477,
+   "Z1": 2e-06,
+   "diseno_def_PAB": 6e-06,
+   "diseno_def_HG": 0.0,
+   "sim_P_deficit": 0.303125,
+   "sim_P_deficit_ic": 0.0367736484,
+   "sim_P_def_UPC": 0.038515625,
+   "sim_P_def_UPC_ic": 0.0118890643,
+   "sim_def_PAB": 4.5220006304,
+   "sim_def_PAB_ic": 0.5654633678,
+   "sim_def_HG": 300.5621624431,
+   "sim_def_HG_ic": 48.361139627,
+   "sim_costo_MM": 41.1916859777,
+   "sim_costo_MM_ic": 0.1028782656
+  },
+  {
+   "escenario": "E4",
+   "rellenos": 5,
+   "costo_MM": 29.5267659164,
+   "Z1": 2e-06,
+   "diseno_def_PAB": 6.5799e-06,
+   "diseno_def_HG": 0.0,
+   "sim_P_deficit": 0.0,
+   "sim_P_deficit_ic": 0.0,
+   "sim_P_def_UPC": 0.0,
+   "sim_P_def_UPC_ic": 0.0,
+   "sim_def_PAB": 0.0,
+   "sim_def_PAB_ic": 0.0,
+   "sim_def_HG": 0.0,
+   "sim_def_HG_ic": 0.0,
+   "sim_costo_MM": 26.0966588732,
+   "sim_costo_MM_ic": 0.0592635805
+  }
+ ],
+ "frontera": {
+  "E1": [
+   [
+    3,
+    29565493.398097165
+   ],
+   [
+    4,
+    27025596.52259065
+   ],
+   [
+    5,
+    26936264.588733107
+   ]
+  ],
+  "E2": [
+   [
+    4,
+    59226823.97401033
+   ]
+  ],
+  "E3": [
+   [
+    5,
+    49389666.49107254
+   ],
+   [
+    6,
+    48372481.21135792
+   ],
+   [
+    7,
+    48325005.72610264
+   ],
+   [
+    8,
+    48304302.39463393
+   ]
+  ],
+  "E4": [
+   [
+    4,
+    30756958.360682067
+   ],
+   [
+    5,
+    30121403.736555055
+   ]
+  ]
+ },
+ "costo_prioridad_invierno": {
+  "lex_costo_MM": 59.22682497401049,
+  "lex_def_PAB": 81.08609650634561,
+  "lex_def_HG": 6536.052708978406,
+  "comp_costo_MM": 58.89667418429826,
+  "comp_def_PAB": 103.85855239130056,
+  "comp_def_HG": 6584.199763875503,
+  "ahorro_MM": 0.3301507897122279,
+  "deficit_evitado": 70.91951078205147
+ },
+ "existencia": {
+  "demanda_obligatoria": 40871.74184808681,
+  "holgura": 38491.458151913204,
+  "delta_max": 0.028413972937591913
+ },
+ "correlacion_realizada": 0.10995018106776394,
+ "calibracion": {
+  "UPC": {
+   "Mar-May": 1.0044689386601247,
+   "Jun-Ago": 1.0012464524773,
+   "Sep-Nov": 1.0010686442882686,
+   "Dic-Feb": 1.0039214316595988
+  },
+  "HG": {
+   "Mar-May": 1.0055752625776138,
+   "Jun-Ago": 1.001476267535328,
+   "Sep-Nov": 1.0075531746505213,
+   "Dic-Feb": 1.0008957207087417
+  }
+ },
+ "semilla": 2026,
+ "versiones": {
+  "python": "3.13.18",
+  "numpy": "2.5.3",
+  "pandas": "3.0.5",
+  "scipy": "1.18.1"
+ }
+}
