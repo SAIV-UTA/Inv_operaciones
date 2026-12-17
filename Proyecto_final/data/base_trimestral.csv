@@ -1,0 +1,17 @@
+anio,trimestre,consumo_PAB_m3,consumo_UPC_m3,consumo_HG_m3,nota
+1,Mar-May,3146.40,62596.80,107971.20,año normal
+1,Jun-Ago,662.40,124299.36,143740.80,año normal
+1,Sep-Nov,1638.00,122948.28,177886.80,año normal
+1,Dic-Feb,2430.00,48988.80,140616.00,año normal
+2,Mar-May,3303.72,65726.64,113369.76,año 1 x 1.05
+2,Jun-Ago,695.52,130514.33,150927.84,año 1 x 1.05
+2,Sep-Nov,1719.90,129095.69,186781.14,año 1 x 1.05
+2,Dic-Feb,2551.50,51438.24,147646.80,año 1 x 1.05
+3,Mar-May,3146.40,62596.80,107971.20,régimen de reducción de listas de espera
+3,Jun-Ago,3146.40,124299.36,143740.80,régimen de reducción de listas de espera
+3,Sep-Nov,3112.20,122948.28,177886.80,régimen de reducción de listas de espera
+3,Dic-Feb,3078.00,48988.80,140616.00,régimen de reducción de listas de espera
+4,Mar-May,3146.40,62596.80,107971.20,epidemia respiratoria en Sep-Nov
+4,Jun-Ago,662.40,124299.36,143740.80,epidemia respiratoria en Sep-Nov
+4,Sep-Nov,1638.00,147714.84,213595.20,epidemia respiratoria en Sep-Nov
+4,Dic-Feb,2430.00,48988.80,140616.00,epidemia respiratoria en Sep-Nov
