@@ -1,0 +1,7 @@
+# Versiones con que se generaron los resultados del informe (Python 3.13)
+numpy>=2.4
+pandas>=2.2
+scipy>=1.16        # scipy.optimize.milp usa el solver HiGHS
+matplotlib>=3.10
+pyyaml>=6.0
+jupyter
