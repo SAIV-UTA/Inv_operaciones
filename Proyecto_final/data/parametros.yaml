@@ -1,0 +1,157 @@
+# Datos de entrada del caso: reabastecimiento intrahospitalario de oxígeno medicinal.
+# Cada parámetro trae su valor y su origen:
+#   Base       -> base determinística de consumo (data/base_trimestral.csv) o datos del hospital (Taller 2).
+#   Supuesto   -> fijado por los autores, sin dato que lo respalde; se somete a sensibilidad.
+#   Calibrado  -> ajustado para que el generador reproduzca la base.
+#   Fuente     -> tomado de una ficha técnica o guía citada en el informe.
+# Unidades: m3 de oxígeno gaseoso; precios en pesos chilenos (CLP).
+
+semilla:
+  valor: 2026
+  origen: "Semilla de todos los generadores aleatorios"
+
+# ---------------------------------------------------------------- Hospital
+dotacion:
+  valor: {UPC: 139, HG: 543, PAB: 19}
+  origen: "Base (camas UPC, camas de hospitalización general, pabellones)"
+consumo_unitario_m3_dia:
+  valor: {UPC: 9.72, HG: 3.60, PAB: 1.80}
+  origen: "Base (m3 por cama-día o por pabellón-día)"
+trimestres:
+  valor:   # [nombre, días, escenario AHP]
+    - [Mar-May, 92, E1]
+    - [Jun-Ago, 92, E2]
+    - [Sep-Nov, 91, E3]
+    - [Dic-Feb, 90, E4]
+  origen: "Base"
+
+# ---------------------------------------------------------------- Generador Monte Carlo
+autocorrelacion_diaria_rho:
+  valor: 0.90
+  origen: "Supuesto"
+sigma_ocupacion:
+  valor: {UPC: 0.06, HG: 0.05}
+  origen: "Supuesto (desviación del ruido lognormal de ocupación)"
+carga_factor_respiratorio_comun:
+  valor: 0.60
+  origen: "Supuesto (peso del factor común UPC-HG; no es la correlación resultante)"
+expansion_capacidad:
+  valor: {UPC: 1.10, HG: 1.05}
+  origen: "Supuesto (camas habilitables fuera de epidemia)"
+expansion_capacidad_epidemia:
+  valor: {UPC: 1.20, HG: 1.20}
+  origen: "Calibrado con el año 4 de la base"
+cv_consumo_unitario:
+  valor: 0.10
+  origen: "Supuesto"
+pabellones_urgencia:
+  valor: 2
+  origen: "Supuesto (decisión del equipo): mínimo diario obligatorio"
+actividad_electiva_fin_de_semana:
+  valor: 0.5
+  origen: "Supuesto (fracción de un día hábil; se eleva si hace falta para conservar la media)"
+probabilidad_epidemia_anual:
+  valor: 0.25
+  origen: "Calibrado (1 de 4 años en la base)"
+magnitud_epidemia_triangular:
+  valor: [1.05, 1.20, 1.35]   # mínimo, moda, máximo
+  origen: "Moda calibrada con el año 4 (+20 %)"
+factor_anual_normal_truncada:
+  valor: [1.0125, 0.02, 0.97, 1.08]   # media, desviación, mínimo, máximo
+  origen: "Media calibrada con los años 1-4; resto supuesto"
+probabilidad_regimen_listas:
+  valor: 0.25
+  origen: "Calibrado (1 de 4 años en la base)"
+
+# ---------------------------------------------------------------- Suministro
+capacidad_estanque_m3:
+  valor: 26100.0
+  origen: "Base (hospital); capacidad total, el nivel mínimo se descuenta aparte"
+precio_granel_clp_m3:
+  valor: {T1: 588.0, T2: 435.0}
+  origen: "Base (hospital): T1 Air Liquide, T2 Indura"
+precio_banco_clp_m3:
+  valor: 1163.0
+  origen: "Base (cilindros AGA/Linde 949 + transporte 214); c^B"
+precio_urgencia_clp_m3:
+  valor: 1163.0
+  origen: "Base (cilindros AGA/Linde 949 + transporte 214); c^E"
+tomas_por_ramal:
+  valor: {T1: 177, T2: 682}
+  origen: "Base (1 por cama UPC/HG y 2 por pabellón: T1 = 139 + 2x19; T2 = 139 + 543)"
+costo_anual_por_toma_clp:
+  valor: 28800.0
+  origen: "Base (hospital); se prorratea a 4 semanas (/13)"
+costo_fijo_banco_clp:
+  valor: 240000.0
+  origen: "Base (hospital), por 4 semanas"
+banco_m3_mes:
+  valor: 48.0
+  origen: "Supuesto Taller 2 (1,7 m3/día en promedio)"
+urgencia_m3_dia:
+  valor: 120.0
+  origen: "Supuesto (cupo diario de instalación compartido por las tres áreas)"
+reserva_obligatoria_m3:
+  valor: 60.0
+  origen: "Base (100 cilindros); fuera del modelo, se usa como umbral de relevancia práctica"
+inventario_inicial_fraccion:
+  valor: 0.5
+  origen: "Supuesto"
+evaporacion_diaria_delta:
+  valor: 0.0016
+  origen: "Fuente: ficha BeaconMedaes, estanques SCS 28 y SCS 32 (caso pesimista; delta = 0 en sensibilidad)"
+nivel_minimo_fraccion:
+  valor: 0.25
+  origen: "Fuente: alarma de relleno al 25 % (NHS England, 2021)"
+horizonte_dias:
+  valor: 28
+  origen: "Decisión de modelado (ventana de 4 semanas)"
+
+# ---------------------------------------------------------------- Logística por escenario
+logistica:
+  valor:
+    E1: {R: 7,  cupo: 1.00, precio: 1.0}
+    E2: {R: 14, cupo: 0.80, precio: 1.3}
+    E3: {R: 7,  cupo: 1.00, precio: 1.0}
+    E4: {R: 7,  cupo: 1.00, precio: 1.0}
+  origen: "Supuesto: a lo más 1 relleno cada R días por estanque; cupo = fracción de L por entrega; en invierno precio x1,3 para granel, banco y urgencia"
+
+# ---------------------------------------------------------------- Pesos AHP
+matriz_ahp_criterios:
+  valor:   # suministro, costo, rellenos
+    - [1,     3,     7]
+    - [0.3333333333, 1, 3]
+    - [0.1428571429, 0.3333333333, 1]
+  origen: "Juicio de los autores (Tabla 6); se usa solo en el referente compensatorio"
+pesos_criterios_omega:
+  valor: [0.669, 0.243, 0.088]
+  origen: "Vector propio de matriz_ahp_criterios, redondeado (CR = 0,006)"
+matriz_ahp_costo_rellenos:
+  valor:
+    - [1, 3]
+    - [0.3333333333, 1]
+  origen: "Juicio de los autores (Tabla 6b): el costo es moderadamente más importante"
+pesos_paso2:
+  valor: [0.75, 0.25]
+  origen: "Vector propio de matriz_ahp_costo_rellenos (CR = 0)"
+pesos_areas_alpha:
+  valor:   # (UPC, PAB, HG) por escenario
+    E1: [0.493, 0.311, 0.196]
+    E2: [0.600, 0.100, 0.300]
+    E3: [0.400, 0.200, 0.400]
+    E4: [0.443, 0.169, 0.387]
+  origen: "AHP de áreas por estación (Tabla 7); CR 0,046 / 0 / 0 / 0,016"
+
+# ---------------------------------------------------------------- Diseño experimental
+replicas_validacion:
+  valor: 300
+  origen: "Decisión de diseño experimental"
+replicas_diseno_y_evaluacion:
+  valor: 200
+  origen: "Decisión de diseño experimental"
+replicas_horizonte_4_anios:
+  valor: {validacion: 150, sensibilidad: 60}
+  origen: "Decisión de diseño experimental"
+dias_suspension_proveedor:
+  valor: [8, 14]   # días 8 a 14 de la ventana (inclusive)
+  origen: "Supuesto (suspensión de 7 días ya ocurrida con Indura)"
